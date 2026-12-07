@@ -30,7 +30,6 @@ bio: My research interests include Machine Learning, Deep Learning, Natural Lang
 # Interests to show in About widget
 interests:
   - Computational Physics
-  - DFT
   - Spintronics
   - Optoelectronics
   - Solar-cell
