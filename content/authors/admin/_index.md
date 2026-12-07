@@ -22,7 +22,7 @@ role: MS Student
 # Organizations/Affiliations to show in About widget
 organizations:
   - name: Department of Physics, Jahangirnagar University
-    url: https://www.cs.iastate.edu/people/al-amin-biswas
+    url: https://juniv.edu/department/phy
 
 # Short bio (displayed in user profile at end of posts)
 bio: My research interests include Machine Learning, Deep Learning, Natural Language Processing, AI in Healthcare, Privacy, and Security.
