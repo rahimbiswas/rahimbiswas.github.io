@@ -66,8 +66,6 @@ summary: >-
   high-temperature applications.
 
 tags:
-  - Density Functional Theory (DFT)
-  - First-Principles Calculations
   - Perovskite Materials
   - Semiconductor Materials
   - Optoelectronics

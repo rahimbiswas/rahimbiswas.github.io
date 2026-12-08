@@ -67,7 +67,6 @@ tags:
   - Ternary Nitrides
   - Optoelectronics
   - Band Gap Engineering
-  - Phonon Dynamics
 
 # Display this page in the Featured widget?
 featured: true

@@ -70,8 +70,6 @@ tags:
   - Half-Metallicity
   - Spintronics
   - Opto-Spintronics
-  - Optoelectronics
-  - Phonon Dynamics
 
 # Display this page in the Featured widget?
 featured: true
