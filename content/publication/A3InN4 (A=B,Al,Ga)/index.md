@@ -69,7 +69,7 @@ tags:
   - Ternary Nitrides
   - Optoelectronics
   - Semiconductors
-  - Band Gap Engineering
+  
 
 # Display this page in the Featured widget?
 featured: true
