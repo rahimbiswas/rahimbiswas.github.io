@@ -201,16 +201,16 @@ sections:
       buttons:
         - name: All
           tag: '*'
-        - name: Spintronics
-          tag: Spintronics
-        - name: Opto-spintronics
-          tag: Opto-spintronics
-        - name: Optoelectronics
-          tag: Optoelectronics
         - name: Machine Learning
           tag: Machine Learning
-        - name: Solr-cell
-          tag: Solr-cell
+        - name: Deep Learning
+          tag: Deep Learning
+        - name: Natural Language Processing
+          tag: Natural Language Processing
+        - name: Human-Computer Interaction
+          tag: Human-Computer Interaction
+        - name: Healthcare
+          tag: Healthcare
     design:
       # Choose how many columns the section has. Valid values: '1' or '2'.
       columns: '2'
@@ -279,17 +279,12 @@ sections:
   #     buttons:
   #       - name: All
   #         tag: '*'
-  #       - name: Spintronics
-          tag: Spintronics
-          - name: Opto-spintronics
-          tag: Opto-spintronics
-          - name: Optoelectronics
-          tag: Optoelectronics
-          - name: Machine Learning
-          tag: Machine Learning
-          - name: Solr-cell
-          tag: Solr-cell
-
+  #       - name: Deep Learning
+  #         tag: Deep Learning
+  #       - name: Software Engineering
+  #         tag: Software Engineering
+  #       - name: Other
+  #         tag: Demo
   #   design:
   #     # Choose how many columns the section has. Valid values: '1' or '2'.
   #     columns: '2'
@@ -344,8 +339,8 @@ sections:
       # text: |-
       #   You can directly mail me.
       # Contact (add or remove contact options as necessary)
-      email: mdrahimbiswas.ju@gmail.com
-      phone: +880 17 9413 9628
+      email: alaminbiswas.cse@gmail.com
+      phone: +880 17 4007 1456
       # appointment_url: 'https://calendly.com'
       # address:
       #   street: 450 Serra Mall
@@ -365,7 +360,7 @@ sections:
       contact_links:
         - icon: facebook
           icon_pack: fab
-          name: Rahim Biswas
+          name: Al Amin Biswas
           link: 'https://web.facebook.com/aab42'
         # - icon: skype
         #   icon_pack: fab
