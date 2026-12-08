@@ -127,8 +127,8 @@ sections:
               
               <span style="font-size: 1.5em;">**Academic Contributions:**</span> <br>
               <span style="font-size: 1.5em;">Research Mentor</span>
-              * <strong>ICPC'24</strong>: * **M.S. Thesis Mentorship (2024–2025)**: Mentored two M.S. students in their thesis research at the Department of Physics, Jahangirnagar University.
-              * <strong>NCPC'23</strong>: Coached BSMRU Team at the National Collegiate Programming Contest (NCPC), Bangladesh, 2023.
+              * <strong>M.S. Thesis Mentorship (2024–2025)</strong>: Mentored two M.S. students in their thesis research at the Department of Physics, Jahangirnagar University.
+              * <strong>M.S. Thesis Mentorship (2024–2025)</strong>: Mentored three M.S. students in thesis research and two students in project work at the Department of Physics, Jahangirnagar University.
 
               <span style="font-size: 1.5em;">Session Chair</span>
               * <strong>ICCCI'21</strong>: Served as a session chair for the 2021 International Conference on Computer Communication and Informatics, IEEE, Sri Shakthi Institute of Engineering and Technology (SIET), India.
