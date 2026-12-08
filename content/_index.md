@@ -121,6 +121,7 @@ sections:
               * Awarded **Best Poster Presenter** at the 11th Conference of Bangladesh Crystallographic Association (11th BCA), University of Dhaka, Bangladesh, 2026.
 
               <span style="font-size: 1.5em;">**Scholarships:**</span>
+              * Received the **National Science and Technology (NST) Fellowship** from the Ministry of Science and Technology, Bangladesh (2025–2026).
               * Received university yearly scholarship for outstanding results.
               * Received scholarship for achieving the top position in the undergraduate entrance exam.
               
