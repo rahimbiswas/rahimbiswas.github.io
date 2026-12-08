@@ -201,14 +201,16 @@ sections:
       buttons:
         - name: All
           tag: '*'
+        - name: Spintronics
+          tag: Spintronics
+        - name: Opto-spintronics
+          tag: Opto-spintronics
+        - name: Optoelectronics
+          tag: Optoelectronics
         - name: Machine Learning
           tag: Machine Learning
-        - name: Deep Learning
-          tag: Deep Learning
-        - name: Human-Computer Interaction
-          tag: Human-Computer Interaction
-        - name: Healthcare
-          tag: Healthcare
+        - name: Solr-cell
+          tag: Solr-cell
     design:
       # Choose how many columns the section has. Valid values: '1' or '2'.
       columns: '2'
