@@ -1,6 +1,6 @@
 ---
 title: Seeking Job Opportunities (Lecturer)
-date: '2024-09-01'
+date: '2026-12-01'
 # Is this an unpublished draft?
 draft: false
 
