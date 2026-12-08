@@ -64,7 +64,7 @@ summary: >-
   and dynamical properties for potential opto-spintronic applications.
 
 tags:
-  - Density Functional Theory (DFT)
+  - DFT
   - First-Principles Calculations
   - Perovskite Materials
   - Half-Metallicity

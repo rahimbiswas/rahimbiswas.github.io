@@ -76,7 +76,7 @@ summary: >-
   barrier coatings, and strong UV optical response.
 
 tags:
-  - Density Functional Theory (DFT)
+  - DFT
   - First-Principles Calculations
   - Thermal Barrier Coating
 

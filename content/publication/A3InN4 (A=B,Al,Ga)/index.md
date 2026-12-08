@@ -64,7 +64,7 @@ summary: >-
 
 tags:
 
-  - Density Functional Theory (DFT)
+  - DFT
   - First-Principles Calculations
   - Ternary Nitrides
   - Band-gap Engineering
