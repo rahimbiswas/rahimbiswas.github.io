@@ -4,6 +4,9 @@ title: 'Multifunctional Orthorhombic XB2Mo (X = Sc, Zr, Nb) Transition-Metal Bor
 # Authors
 authors:
   - Md. Rony Hossain
+  - Akash Paul
+  - Basanti Banik
+  - Md. Rahim Biswas
   - Sourav Kumar Sutradhar
   - Shahina Haque
   - Md. Mahmudul Hasan Biplob
