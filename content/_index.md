@@ -118,8 +118,7 @@ sections:
           date_start: '2013-01-26'
           description: |2-
               <span style="font-size: 1.5em;">**Research Awards:**</span>
-              * Received best paper award from the Third International Conference on Smart Systems: Innovations in Computing (SSIC), Springer, 2021.
-              * Received best paper award from the International Conference on Machine Intelligence and Data Science Applications (MIDAS), Springer, 2021.
+              * Awarded **Best Poster Presenter** at the 11th Conference of Bangladesh Crystallographic Association (11th BCA), University of Dhaka, Bangladesh, 2026.
 
               <span style="font-size: 1.5em;">**Scholarships:**</span>
               * Received university yearly scholarship for outstanding results.
