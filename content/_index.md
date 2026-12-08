@@ -201,6 +201,8 @@ sections:
       buttons:
         - name: All
           tag: '*'
+        - name: DFT
+          tag: DFT
         - name: Spintronics
           tag: Spintronics
         - name: Opto-Spintronics
