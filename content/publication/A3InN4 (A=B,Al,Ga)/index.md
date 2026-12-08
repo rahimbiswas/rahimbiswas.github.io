@@ -63,9 +63,12 @@ summary: >-
   optoelectronic applications.
 
 tags:
+
+  - Density Functional Theory (DFT)
   - First-Principles Calculations
   - Ternary Nitrides
   - Optoelectronics
+  - Semiconductors
   - Band Gap Engineering
 
 # Display this page in the Featured widget?

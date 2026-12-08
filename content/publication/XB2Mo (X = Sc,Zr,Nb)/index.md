@@ -79,7 +79,7 @@ tags:
   - Density Functional Theory (DFT)
   - First-Principles Calculations
   - Thermal Barrier Coating
-  - Optoelectronics
+
 
 # Display this page in the Featured widget?
 featured: true
