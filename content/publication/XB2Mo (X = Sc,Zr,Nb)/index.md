@@ -6,7 +6,7 @@ authors:
   - Md. Rony Hossain
   - Akash Paul
   - Basanti Banik
-  - Md. Rahim Biswas
+  - admin
   - Sourav Kumar Sutradhar
   - Shahina Haque
   - Md. Mahmudul Hasan Biplob
