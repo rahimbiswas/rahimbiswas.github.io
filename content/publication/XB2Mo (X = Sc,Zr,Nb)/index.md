@@ -76,16 +76,10 @@ summary: >-
   barrier coatings, and strong UV optical response.
 
 tags:
-  - Density Functional Theory
+  - Density Functional Theory (DFT)
   - First-Principles Calculations
-  - Transition-Metal Borides
-  - Mechanical Properties
-  - Vickers Hardness
   - Thermal Barrier Coating
-  - Thermal Properties
   - Phonon Dynamics
-  - Electronic Properties
-  - Optical Properties
   - Optoelectronics
 
 # Display this page in the Featured widget?
