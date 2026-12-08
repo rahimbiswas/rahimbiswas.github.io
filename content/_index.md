@@ -279,12 +279,17 @@ sections:
   #     buttons:
   #       - name: All
   #         tag: '*'
-  #       - name: Deep Learning
-  #         tag: Deep Learning
-  #       - name: Software Engineering
-  #         tag: Software Engineering
-  #       - name: Other
-  #         tag: Demo
+  #       - name: Spintronics
+          tag: Spintronics
+          - name: Opto-spintronics
+          tag: Opto-spintronics
+          - name: Optoelectronics
+          tag: Optoelectronics
+          - name: Machine Learning
+          tag: Machine Learning
+          - name: Solr-cell
+          tag: Solr-cell
+
   #   design:
   #     # Choose how many columns the section has. Valid values: '1' or '2'.
   #     columns: '2'
