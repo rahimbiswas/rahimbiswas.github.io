@@ -126,8 +126,8 @@ sections:
               * Received **scholarship for achieving the top position** in the undergraduate entrance exam.
               
               <span style="font-size: 1.5em;">**Academic Contributions:**</span> <br>
-              <span style="font-size: 1.5em;">Coach</span>
-              * <strong>ICPC'24</strong>: Coached BSMRU Team at the International Collegiate Programming Contest (ICPC) Asia Dhaka Regional 2024.
+              <span style="font-size: 1.5em;">Research Mentor</span>
+              * <strong>ICPC'24</strong>: * **M.S. Thesis Mentorship (2024–2025)**: Mentored two M.S. students in their thesis research at the Department of Physics, Jahangirnagar University.
               * <strong>NCPC'23</strong>: Coached BSMRU Team at the National Collegiate Programming Contest (NCPC), Bangladesh, 2023.
 
               <span style="font-size: 1.5em;">Session Chair</span>
