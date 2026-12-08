@@ -122,8 +122,8 @@ sections:
 
               <span style="font-size: 1.5em;">**Scholarships:**</span>
               * Received the **National Science and Technology (NST) Fellowship** from the Ministry of Science and Technology, Bangladesh (2025–2026).
-              * Received university yearly scholarship for outstanding results.
-              * Received scholarship for achieving the top position in the undergraduate entrance exam.
+              * Received **university yearly scholarship** for outstanding results.
+              * Received **scholarship for achieving the top position** in the undergraduate entrance exam.
               
               <span style="font-size: 1.5em;">**Academic Contributions:**</span> <br>
               <span style="font-size: 1.5em;">Coach</span>
