@@ -62,27 +62,21 @@ sections:
       #   Leave `date_end` empty if it's your current employer.
       #   Begin multi-line descriptions with YAML's `|2-` multi-line prefix.
       items:
-        - title: Graduate Teaching Assistant
-          company: Iowa State University
-          company_url: 'https://www.cs.iastate.edu/people/al-amin-biswas'
-          company_logo: isu
-          location: Ames, Iowa, USA
-          date_start: '2025-08-18'
-          date_end: ''
+        
         - title: Lecturer
           company: Daffodil International University (DIU)
           company_url: 'https://daffodilvarsity.edu.bd/'
           company_logo: diu
-          location: Dhaka, Bangladesh
-          date_start: '2022-01-01'
-          date_end: '2023-01-31'
+          location: Savar, Dhaka, Bangladesh
+          date_start: '2027-01-01'
+          date_end: ''
         - title: Research Assistant (RA)
           company: Department of Physics, Jahangirnagar University
           company_url: 'https://juniv.edu/department/phy'
           company_logo: JU
           location: Savar, Dhaka, Bangladesh
-          date_start: '2027-01-01'
-          date_end: ''
+          date_start: '2026-06-01'
+          date_end: '2027-09-31'
 
     design:
       columns: '2'
