@@ -2,10 +2,8 @@
 title: Public Sentiment Analysis on COVID-19 Vaccination
 summary: Analyze peoples' reactions about COVID-19 vaccines and vaccination from the social media data to understand the sentiment.
 tags:
-  - Natural Language Processing
   - Machine Learning
   - Deep Learning
-  - Healthcare
 date: '2022-01-01T00:00:00Z'
 
 # Optional external URL for project (replaces project detail page).
