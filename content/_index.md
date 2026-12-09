@@ -90,13 +90,13 @@ sections:
           location: Dhaka, Bangladesh
           date_start: '2022-01-01'
           date_end: '2023-01-31'
-        - title: Lecturer
-          company: Daffodil International University (DIU)
-          company_url: 'https://daffodilvarsity.edu.bd/'
-          company_logo: diu
+        - title: Research Assistant (RA)
+          company: Department of Physics, Jahangirnagar University (JU)
+          company_url: 'https://juniv.edu/department/phy'
+          company_logo: JU
           location: Dhaka, Bangladesh
-          date_start: '2018-09-05'
-          date_end: '2021-12-31'
+          date_start: '2027-01-01'
+          date_end: ''
 
     design:
       columns: '2'
