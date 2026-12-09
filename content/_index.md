@@ -69,7 +69,7 @@ sections:
           location: Ames, Iowa, USA
           date_start: '2025-08-18'
           date_end: ''
-        - title: Senior Lecturer
+        - title: Lecturer
           company: Daffodil International University (DIU)
           company_url: 'https://daffodilvarsity.edu.bd/'
           company_logo: diu
