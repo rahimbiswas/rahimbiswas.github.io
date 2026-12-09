@@ -108,7 +108,7 @@ sections:
               <span style="font-size: 1.5em;">**Academic Contributions:**</span> <br>
               <span style="font-size: 1.5em;">Research Mentor</span>
               * <strong>M.S. Thesis Mentorship (2024–2025)</strong>: Mentored two M.S. students in their thesis research at the Department of Physics, Jahangirnagar University.
-              * <strong>M.S. Thesis Mentorship (2024–2025)</strong>: Mentored three M.S. students in thesis research and two students in project work at the Department of Physics, Jahangirnagar University.
+              * <strong>M.S. Thesis Mentorship (2025–2026)</strong>: Mentored four M.S. students in thesis research and two students in project work at the Department of Physics, Jahangirnagar University.
 
               <span style="font-size: 1.5em;">Session Chair</span>
               * <strong>ICCCI'21</strong>: Served as a session chair for the 2021 International Conference on Computer Communication and Informatics, IEEE, Sri Shakthi Institute of Engineering and Technology (SIET), India.
@@ -124,15 +124,10 @@ sections:
               * <strong>JMIR</strong>: Served as a reviewer for JMIR.
               * <strong>JMIR Medical Informatics</strong>: Served as a reviewer for JMIR Medical Informatics.
               * <strong>JMIR Medical Education</strong>: Served as a reviewer for JMIR Medical Education.
-              * <strong>International Journal of Human-Computer Studies</strong>: Served as a reviewer for International Journal of Human-Computer Studies, Elsevier journal.
-              * <strong>Computers and Programs in Biomedicine</strong>: Served as a reviewer for Computers and Programs in Biomedicine, Elsevier journal.
-              * <strong>Computer Methods and Programs in Biomedicine Update</strong>: Served as a reviewer for Computer Methods and Programs in Biomedicine Update, Elsevier journal.
-              * <strong>Computers and Electronics in Agriculture</strong>: Served as a reviewer for Computers and Electronics in Agriculture, Elsevier journal.
               * <strong>Computers in Biology and Medicine</strong>: Served as a reviewer for Computers in Biology and Medicine, Elsevier journal.
               * <strong>Array</strong>: Served as a reviewer for Array, Elsevier journal.
               * <strong>Heliyon</strong>: Served as a reviewer for Heliyon, Elsevier journal.
-              * <strong>APST</strong>: Served as a reviewer for Asia-Pacific Journal of Science and Technology (APST), Division of Research Administration, Khon Kaen University, Thailand.
-
+          
               <span style="font-size: 1.5em;">Conference</span>
               * <strong>11th BCA'26</strong>: Presented a research poster titled "First-Principles Prediction of Half-Metallic Ferromagnetism, Mechanical Properties, and Direction Dependent Optical Response in Hexagonal CsVO<sub>2</sub> for Spintronic Applications" at the 11th Conference of Bangladesh Crystallographic Association, University of Dhaka, Dhaka, Bangladesh (November 27–28, 2026). [<strong>Best Poster Presenter Award</strong>]
               * <strong>2nd ICFS:ITGI'26</strong>: Presented a research paper titled "Pressure-Dependent Structural, Elastic, Electronic and Optical Properties of Cubic AsSiO<sub>3</sub> Perovskite: A First-Principles Study" at the 2nd International Conference on Frontiers in Science: Innovation &amp; Technology for Greener Industry, BUET, Dhaka, Bangladesh (January 15–16, 2026). 
