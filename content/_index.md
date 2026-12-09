@@ -90,13 +90,13 @@ sections:
           location: Dhaka, Bangladesh
           date_start: '2022-01-01'
           date_end: '2023-01-31'
-        -title: Research Assistant (RA)
-         company: Department of Physics, Jahangirnagar University
-         company_url: 'https://juniv.edu/department/phy'
-         company_logo: JU
-         location: Savar, Dhaka, Bangladesh
-         date_start: '2027-01-01'
-         date_end: ''
+        - title: Research Assistant (RA)
+          company: Department of Physics, Jahangirnagar University
+          company_url: 'https://juniv.edu/department/phy'
+          company_logo: JU
+          location: Savar, Dhaka, Bangladesh
+          date_start: '2027-01-01'
+          date_end: ''
 
     design:
       columns: '2'
