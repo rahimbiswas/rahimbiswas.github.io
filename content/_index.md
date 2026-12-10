@@ -114,14 +114,11 @@ sections:
               * <strong>MIDAS'21</strong>: Served as co-convener for the International Conference on Machine Intelligence and Data Science Applications (MIDAS 2021), Springer, Comilla University, Cumilla, Bangladesh.
               
               <span style="font-size: 1.5em;">Judge</span>
-              * <strong>IC4IR'21</strong>: Served as a judge for the Mujib 100 Idea Contest 2021, organized by the University Grants Commission (UGC) of Bangladesh, as part of the 4th Industrial Revolution and Beyond (IC4IR 2021) conference.
+              * <strong>IC4IR'21</strong>: Served as a judge for the Idea Contest 2021, organized by the University Grants Commission (UGC) of Bangladesh, as part of the 4th Industrial Revolution and Beyond (IC4IR 2021) conference.
  
               <span style="font-size: 1.5em;">Journal Reviewer</span>
               * <strong>IEEE Access</strong>: Served as a reviewer for IEEE Access.
               * <strong>JMIR</strong>: Served as a reviewer for JMIR.
-              * <strong>JMIR Medical Informatics</strong>: Served as a reviewer for JMIR Medical Informatics.
-              * <strong>JMIR Medical Education</strong>: Served as a reviewer for JMIR Medical Education.
-              * <strong>Computers in Biology and Medicine</strong>: Served as a reviewer for Computers in Biology and Medicine, Elsevier journal.
               * <strong>Array</strong>: Served as a reviewer for Array, Elsevier journal.
               * <strong>Heliyon</strong>: Served as a reviewer for Heliyon, Elsevier journal.
           
@@ -131,7 +128,7 @@ sections:
 
 
               <span style="font-size: 1.5em;">Speaker</span>
-              * <strong>Lead Speaker</strong>, "Application of Artificial Intelligence and Technology in Education and Research", BSMRU, Kishoreganj, Bangladesh, December, 2023.
+              * <strong>Lead Speaker</strong>, "DFT-Based Spintronics and Optoelectronic Materials for Education and Research,” Department of Physics, Jahangirnagar University, 2026.
 
           url: ''
       
