@@ -111,10 +111,10 @@ sections:
               * <strong>M.S. Thesis Mentorship (2025–2026)</strong>: Mentored four M.S. students in thesis research and two students in project work at the Department of Physics, Jahangirnagar University.
 
               <span style="font-size: 1.5em;">Co-convener</span>
-              * <strong>MIDAS'21</strong>: Served as co-convener for the International Conference on Machine Intelligence and Data Science Applications (MIDAS 2021), Springer, Comilla University, Cumilla, Bangladesh.
+              * <strong>MIDAS'21</strong>: Served as co-convener for the Conference on Material Science, Comilla University, Bangladesh.
               
               <span style="font-size: 1.5em;">Judge</span>
-              * <strong>IC4IR'21</strong>: Served as a judge for the Idea Contest 2021, organized by the University Grants Commission (UGC) of Bangladesh, as part of the 4th Industrial Revolution and Beyond (IC4IR 2021) conference.
+              * <strong>IC4IR'21</strong>: Served as a judge for the Idea Contest 2021, organized by the JU, as part of the 4th Industrial Revolution and Beyond (IC4IR 2021) conference.
  
               <span style="font-size: 1.5em;">Journal Reviewer</span>
               * <strong>IEEE Access</strong>: Served as a reviewer for IEEE Access.
