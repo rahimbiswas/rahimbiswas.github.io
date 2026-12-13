@@ -62,7 +62,6 @@ sections:
       #   Leave `date_end` empty if it's your current employer.
       #   Begin multi-line descriptions with YAML's `|2-` multi-line prefix.
       items:
-        
         - title: Lecturer
           company: Daffodil International University (DIU)
           company_url: 'https://daffodilvarsity.edu.bd/'
