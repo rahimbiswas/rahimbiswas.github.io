@@ -125,7 +125,7 @@ sections:
             
 
               <span style="font-size: 1.5em;">Speaker</span>
-              * <strong>Lead Speaker</strong>, ''First-Principles (DFT) Approaches to Studying Materials Properties,'' \textit{Condensed Matter Physics (CMP) Lab}, Department of Physics, Jahangirnagar University, Savar, Dhaka, Bangladesh, December, 2026.
+              * <strong>Lead Speaker</strong>, ''First-Principles (DFT) Approaches to Studying Materials Properties,'' Condensed Matter Physics (CMP) Lab, Department of Physics, Jahangirnagar University, Savar, Dhaka, Bangladesh, December, 2026.
 
           url: ''
       
