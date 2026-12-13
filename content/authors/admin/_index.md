@@ -3,7 +3,7 @@
 title: Md. Rahim Biswas
 
 # # # Name pronunciation (optional)
-# name_pronunciation: Md. Biswas
+# name_pronunciation: Md. Rahim Biswas
 
 # Full name (for SEO)
 first_name: Md. Rahim
