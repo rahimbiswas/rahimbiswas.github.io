@@ -111,7 +111,7 @@ sections:
               * <strong>M.S. Thesis Mentorship (2025–2026)</strong>: Mentored four M.S. students in thesis research and two students in project work at the Department of Physics, Jahangirnagar University.
 
               <span style="font-size: 1.5em;">Journal Reviewer</span>
-              * <strong>IEEE Access</strong>: Served as a reviewer for IEEE Access.
+              * <strong>Scientific reports</strong>: Served as a reviewer for Scientific reports.
               * <strong>JMIR</strong>: Served as a reviewer for JMIR.
               * <strong>Surface and Interfaces</strong>: Served as a reviewer for Surface and Interfaces, Elsevier journal.
               * <strong>Heliyon</strong>: Served as a reviewer for Heliyon, Elsevier journal.
