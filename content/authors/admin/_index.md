@@ -25,7 +25,7 @@ organizations:
     url: https://juniv.edu/department/phy
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research interests include DFT, Spintronic Devices, Optoelectronics, Machine Learning, Solar-cell materials.
+bio: My research interests include Machine Learning, Deep Learning, Natural Language Processing, AI in Healthcare, Privacy, and Security.
 
 # Interests to show in About widget
 interests:
@@ -122,5 +122,5 @@ highlight_name: true
 
 I completed my Bachelor of Science (B.Sc.) degree in Physics from the Department of Physics, Jahangirnagar University (JU), savar, Dhaka, Bangladesh, with a CGPA of 3.79. Currently, I am pursuing my Master of Science (M.S.) degree in the same department. My academic interests include modern physics, computational physics, data analysis, and emerging interdisciplinary applications of science and technology.
 
-I am currently seeking academic opportunities as a Lecturer in Physics at universities and higher educational institutions. I am enthusiastic about teaching, research, and academic development, and I aim to build a career in higher education and scientific research.  My published research has received over 3 citations on Google Scholar.
+I am currently seeking academic opportunities as a Lecturer in Physics at universities and higher educational institutions. I am enthusiastic about teaching, research, and academic development, and I aim to build a career in higher education and scientific research.
 {style="text-align: justify;"}
