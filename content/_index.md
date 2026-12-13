@@ -69,7 +69,7 @@ sections:
           location: Dhaka, Bangladesh
           date_start: '2027-01-01'
           date_end: ''
-        - title: Lecturer
+        - title: Research Assistant (RA)
           company: Jahangirnagar University (JU)
           company_url: 'https://juniv.edu/department/phy'
           company_logo: JU
@@ -125,7 +125,7 @@ sections:
             
 
               <span style="font-size: 1.5em;">Speaker</span>
-              * <strong>Lead Speaker</strong>, "Application of Artificial Intelligence and Technology in Education and Research", BSMRU, Kishoreganj, Bangladesh, December, 2023.
+              * <strong>Lead Speaker</strong>, ''First-Principles (DFT) Approaches to Studying Materials Properties,'' \textit{Condensed Matter Physics (CMP) Lab}, Department of Physics, Jahangirnagar University, Savar, Dhaka, Bangladesh, December, 2026.
 
           url: ''
       
