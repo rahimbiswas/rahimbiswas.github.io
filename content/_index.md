@@ -110,11 +110,11 @@ sections:
               * <strong>M.S. Thesis Mentorship (2024–2025)</strong>: Mentored two M.S. students in their thesis research at the Department of Physics, Jahangirnagar University.
               * <strong>M.S. Thesis Mentorship (2025–2026)</strong>: Mentored four M.S. students in thesis research and two students in project work at the Department of Physics, Jahangirnagar University.
 
-              <span style="font-size: 1.5em;">Journal Reviewer</span>
-              * <strong>Scientific reports</strong>: Served as a reviewer for Scientific reports.
-              * <strong>JMIR</strong>: Served as a reviewer for JMIR.
-              * <strong>Surface and Interfaces</strong>: Served as a reviewer for Surface and Interfaces, Elsevier journal.
-              * <strong>Heliyon</strong>: Served as a reviewer for Heliyon, Elsevier journal.
+             <span style="font-size: 1.5em;">Journal Reviewer</span>
+              * <strong>Scientific Reports</strong> (Springer Nature)
+              * <strong>Journal of Medical Internet Research (JMIR)</strong> (JMIR Publications)
+              * <strong>Surfaces and Interfaces</strong> (Elsevier)
+              * <strong>Heliyon</strong> (Cell Press/Elsevier)
           
               <span style="font-size: 1.5em;">Conference</span>
               * <strong>11th BCA'26</strong>: Presented a research poster titled "First-Principles Prediction of Half-Metallic Ferromagnetism, Mechanical Properties, and Direction Dependent Optical Response in Hexagonal CsVO<sub>2</sub> for Spintronic Applications" at the 11th Conference of Bangladesh Crystallographic Association, University of Dhaka, Dhaka, Bangladesh (November 27–28, 2026). [<strong>Best Poster Presenter Award</strong>]
