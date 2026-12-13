@@ -62,21 +62,41 @@ sections:
       #   Leave `date_end` empty if it's your current employer.
       #   Begin multi-line descriptions with YAML's `|2-` multi-line prefix.
       items:
+        - title: Graduate Teaching Assistant
+          company: Iowa State University
+          company_url: 'https://www.cs.iastate.edu/people/al-amin-biswas'
+          company_logo: isu
+          location: Ames, Iowa, USA
+          date_start: '2025-08-18'
+          date_end: ''
+        - title: Assistant Professor (On Study Leave)
+          company: Kishoreganj University
+          company_url: 'https://cse.kiu.ac.bd/viewprofile/2'
+          company_logo: kiu
+          location: Kishoreganj, Bangladesh
+          date_start: '2026-02-23'
+          date_end: ''
+        - title: Lecturer
+          company: Kishoreganj University
+          company_url: 'https://cse.kiu.ac.bd/viewprofile/2'
+          company_logo: kiu
+          location: Kishoreganj, Bangladesh
+          date_start: '2023-02-05'
+          date_end: '2026-02-22'
+        - title: Senior Lecturer
+          company: Daffodil International University (DIU)
+          company_url: 'https://daffodilvarsity.edu.bd/'
+          company_logo: diu
+          location: Dhaka, Bangladesh
+          date_start: '2022-01-01'
+          date_end: '2023-01-31'
         - title: Lecturer
           company: Daffodil International University (DIU)
           company_url: 'https://daffodilvarsity.edu.bd/'
           company_logo: diu
-          location: Savar, Dhaka, Bangladesh
-          date_start: '2027-01-01'
-          date_end: ''
-        - title: Research Assistant (RA) 
-          company: Department of Physics, Jahangirnagar University (JU)
-          company_url: 'https://juniv.edu/department/phy'
-          company_logo: JU
-          location: Savar, Dhaka, Bangladesh
-          date_start: '2026-06-06'
-          date_end: '2027-02-02'
-
+          location: Dhaka, Bangladesh
+          date_start: '2018-09-05'
+          date_end: '2021-12-31'
 
     design:
       columns: '2'
@@ -94,35 +114,71 @@ sections:
       #   Leave other parameters empty if not required.
       #   Begin multi-line descriptions with YAML's `|2-` multi-line prefix.
       items:
-        - date_end: '2026-12-31'
-          date_start: '2020-01-03'
+        - date_end: '2024-12-31'
+          date_start: '2013-01-26'
           description: |2-
               <span style="font-size: 1.5em;">**Research Awards:**</span>
-              * Awarded **Best Poster Presenter** at the 11th Conference of Bangladesh Crystallographic Association (11th BCA), University of Dhaka, Bangladesh, 2026.
+              * Received best paper award from the Third International Conference on Smart Systems: Innovations in Computing (SSIC), Springer, 2021.
+              * Received best paper award from the International Conference on Machine Intelligence and Data Science Applications (MIDAS), Springer, 2021.
 
               <span style="font-size: 1.5em;">**Scholarships:**</span>
-              * Received the **National Science and Technology (NST) Fellowship** from the Ministry of Science and Technology, Bangladesh (2025–2026).
-              * Received the **University Merit Scholarship** for outstanding results in undergraduate and master's studies.
-              * Received the **scholarship for achieving the top position** in the undergraduate entrance exam.
+              * Received university yearly scholarship for outstanding results.
+              * Received scholarship for achieving the top position in the undergraduate entrance exam.
               
               <span style="font-size: 1.5em;">**Academic Contributions:**</span> <br>
-              <span style="font-size: 1.5em;">Research Mentor</span>
-              * <strong>M.S. Thesis Mentorship (2024–2025)</strong>: Mentored two M.S. students in their thesis research at the Department of Physics, Jahangirnagar University.
-              * <strong>M.S. Thesis Mentorship (2025–2026)</strong>: Mentored four M.S. students in thesis research and two students in project work at the Department of Physics, Jahangirnagar University.
+              <span style="font-size: 1.5em;">Coach</span>
+              * <strong>ICPC'24</strong>: Coached BSMRU Team at the International Collegiate Programming Contest (ICPC) Asia Dhaka Regional 2024.
+              * <strong>NCPC'23</strong>: Coached BSMRU Team at the National Collegiate Programming Contest (NCPC), Bangladesh, 2023.
 
-             <span style="font-size: 1.5em;">Journal Reviewer</span>
-              * <strong>Scientific Reports</strong> (Springer Nature)
-              * <strong>Journal of Medical Internet Research (JMIR)</strong> (JMIR Publications)
-              * <strong>Surfaces and Interfaces</strong> (Elsevier)
-              * <strong>Heliyon</strong> (Cell Press/Elsevier)
-          
-              <span style="font-size: 1.5em;">Conference</span>
-              * <strong>11th BCA'26</strong>: Presented a research poster titled "First-Principles Prediction of Half-Metallic Ferromagnetism, Mechanical Properties, and Direction Dependent Optical Response in Hexagonal CsVO<sub>2</sub> for Spintronic Applications" at the 11th Conference of Bangladesh Crystallographic Association, University of Dhaka, Dhaka, Bangladesh (November 27–28, 2026). [<strong>Best Poster Presenter Award</strong>]
-              * <strong>2nd ICFS:ITGI'26</strong>: Presented a research poster titled "Pressure-Dependent Structural, Elastic, Electronic and Optical Properties of Cubic AsSiO<sub>3</sub> Perovskite: A First-Principles Study" at the 2nd International Conference on Frontiers in Science: Innovation &amp; Technology for Greener Industry, BUET, Dhaka, Bangladesh (January 15–16, 2026). 
+              <span style="font-size: 1.5em;">Session Chair</span>
+              * <strong>ICCCI'21</strong>: Served as a session chair for the 2021 International Conference on Computer Communication and Informatics, IEEE, Sri Shakthi Institute of Engineering and Technology (SIET), India.
 
+              <span style="font-size: 1.5em;">Co-convener</span>
+              * <strong>MIDAS'21</strong>: Served as co-convener for the International Conference on Machine Intelligence and Data Science Applications (MIDAS 2021), Springer, Comilla University, Cumilla, Bangladesh.
+              
+              <span style="font-size: 1.5em;">Judge</span>
+              * <strong>IC4IR'21</strong>: Served as a judge for the Mujib 100 Idea Contest 2021, organized by the University Grants Commission (UGC) of Bangladesh, as part of the 4th Industrial Revolution and Beyond (IC4IR 2021) conference.
+ 
+              <span style="font-size: 1.5em;">Journal Reviewer</span>
+              * <strong>IEEE Access</strong>: Served as a reviewer for IEEE Access.
+              * <strong>JMIR</strong>: Served as a reviewer for JMIR.
+              * <strong>JMIR Medical Informatics</strong>: Served as a reviewer for JMIR Medical Informatics.
+              * <strong>JMIR Medical Education</strong>: Served as a reviewer for JMIR Medical Education.
+              * <strong>International Journal of Human-Computer Studies</strong>: Served as a reviewer for International Journal of Human-Computer Studies, Elsevier journal.
+              * <strong>Computers and Programs in Biomedicine</strong>: Served as a reviewer for Computers and Programs in Biomedicine, Elsevier journal.
+              * <strong>Computer Methods and Programs in Biomedicine Update</strong>: Served as a reviewer for Computer Methods and Programs in Biomedicine Update, Elsevier journal.
+              * <strong>Computers and Electronics in Agriculture</strong>: Served as a reviewer for Computers and Electronics in Agriculture, Elsevier journal.
+              * <strong>Computers in Biology and Medicine</strong>: Served as a reviewer for Computers in Biology and Medicine, Elsevier journal.
+              * <strong>Array</strong>: Served as a reviewer for Array, Elsevier journal.
+              * <strong>Heliyon</strong>: Served as a reviewer for Heliyon, Elsevier journal.
+              * <strong>Healthcare Analytics</strong>: Served as a reviewer for Healthcare Analytics, Elsevier journal.
+              * <strong>CRBS</strong>: Served as a reviewer for Current Research in Behavioral Sciences (CRBS), Elsevier journal.
+              * <strong>Applied Nursing Research</strong>: Served as a reviewer for Applied Nursing Research, Elsevier journal.
+              * <strong>Machine Learning with Applications</strong>: Served as a reviewer for Machine Learning with Applications, Elsevier journal.
+              * <strong>SASC</strong>: Served as a reviewer for Systems and Soft Computing (SASC), Elsevier journal.
+              * <strong>Medical Engineering and Physics</strong>: Served as a reviewer for Medical Engineering and Physics, Elsevier journal.
+              * <strong>SSHO</strong>: Served as a reviewer for Social Sciences & Humanities Open (SSHO), Elsevier journal.
+              * <strong>Cogent Engineering</strong>: Served as a reviewer for Cogent Engineering, Taylor & Francis journal.
+              * <strong>CMBBE</strong>: Served as a reviewer for Computer Methods in Biomechanics and Biomedical Engineering (CMBBE), Taylor & Francis journal.
+              * <strong> International Journal of Digital Earth</strong>: Served as a reviewer for  International Journal of Digital Earth, Taylor & Francis journal.
+              * <strong>BEEI</strong>: Served as a reviewer for Bulletin of Electrical Engineering and Informatics (BEEI), Published by the Institute of Advanced Engineering and Science, Indonesia. 
+              * <strong>IJEECS</strong>: Served as a reviewer for Indonesian Journal of Electrical Engineering and Computer Science (IJEECS), Published by the Institute of Advanced Engineering and Science, Indonesia.  
+              * <strong>APST</strong>: Served as a reviewer for Asia-Pacific Journal of Science and Technology (APST), Division of Research Administration, Khon Kaen University, Thailand.
+
+              <span style="font-size: 1.5em;">Conference Reviewer</span>
+              * <strong>CHI'25</strong>: Served as a reviewer for the ACM CHI Conference on Human Factors in Computing Systems, Yokohama, Japan (Rank: A*). [<strong>Flagship conference in the field of Human-Computer Interaction</strong>] 
+              * <strong>HRI'25</strong>: Served as a reviewer for the IEEE/ACM International Conference on Human-Robot Interaction, Melbourne, Australia (Rank: A*). [<strong>Flagship conference in the field of Human-Robot Interaction</strong>]
+              * <strong>MobileHCI'25</strong>: Served as a reviewer for the ACM International Conference on Mobile Human-Computer Interaction (MobileHCI), Sharm El-Sheikh, Egypt (Rank: B).
+              * <strong>ICEFronT'26</strong>: Served as a reviewer for the the International Conference on Engineering and Frontier Technologies, IEEE, Mawlana Bhashani Science and Technology University (MBSTU), Tangail, Bangladesh.
+              * <strong>MIET'24</strong>: Served as a reviewer for the International Conference on Machine Intelligence and Emerging Technologies, Springer, Noakhali Science and Technology University (NSTU), Bangladesh.
+              * <strong>EISBG'24</strong>: Served as a reviewer for the International Conference on Embracing Industry 4.0 for Sustainable Business Growth, Noakhali Science and Technology University (NSTU), Noakhali, Bangladesh.
+              * <strong>CSAE'22</strong>: Served as a reviewer for the International Conference on Computer Science and Application Engineering, ACM International Conference Proceedings Series, Nanjing, China.
+              * <strong>ICSCT'21</strong>: Served as a reviewer for the International Conference on Science & Contemporary Technologies, IEEE, Bangladesh University of Business and Technology (BUBT), Dhaka, Bangladesh.
+              * <strong>ICCCI'21</strong>: Served as a reviewer for the 2021 International Conference on Computer Communication and Informatics, IEEE, Sri Shakthi Institute of Engineering and Technology (SIET), India.
+              * <strong>MIDAS'21</strong>: Served as reviewer for the International Conference on Machine Intelligence and Data Science Applications (MIDAS 2021), Springer, Comilla University, Cumilla, Bangladesh.
 
               <span style="font-size: 1.5em;">Speaker</span>
-              * <strong>Lead Speaker</strong>, "DFT-Based Spintronics and Optoelectronic Materials for Education and Research,” Department of Physics, Jahangirnagar University, 2026.
+              * <strong>Lead Speaker</strong>, "Application of Artificial Intelligence and Technology in Education and Research", BSMRU, Kishoreganj, Bangladesh, December, 2023.
 
           url: ''
       
@@ -145,8 +201,6 @@ sections:
       buttons:
         - name: All
           tag: '*'
-        - name: DFT
-          tag: DFT
         - name: Spintronics
           tag: Spintronics
         - name: Opto-Spintronics
