@@ -110,16 +110,10 @@ sections:
               * <strong>M.S. Thesis Mentorship (2024–2025)</strong>: Mentored two M.S. students in their thesis research at the Department of Physics, Jahangirnagar University.
               * <strong>M.S. Thesis Mentorship (2025–2026)</strong>: Mentored four M.S. students in thesis research and two students in project work at the Department of Physics, Jahangirnagar University.
 
-              <span style="font-size: 1.5em;">Co-convener</span>
-              * <strong>MIDAS'21</strong>: Served as co-convener for the Conference on Material Science, Comilla University, Bangladesh.
-              
-              <span style="font-size: 1.5em;">Judge</span>
-              * <strong>IC4IR'21</strong>: Served as a judge for the Idea Contest 2021, organized by the JU, as part of the 4th Industrial Revolution and Beyond (IC4IR 2021) conference.
- 
               <span style="font-size: 1.5em;">Journal Reviewer</span>
               * <strong>IEEE Access</strong>: Served as a reviewer for IEEE Access.
               * <strong>JMIR</strong>: Served as a reviewer for JMIR.
-              * <strong>Array</strong>: Served as a reviewer for Array, Elsevier journal.
+              * <strong>Surface and Interfaces</strong>: Served as a reviewer for Surface and Interfaces, Elsevier journal.
               * <strong>Heliyon</strong>: Served as a reviewer for Heliyon, Elsevier journal.
           
               <span style="font-size: 1.5em;">Conference</span>
