@@ -4,6 +4,7 @@ summary: Applied six machine learning classifiers with feature selection methods
 
 tags:
   - Machine Learning
+  - Healthcare
 
 date: '2020-05-01T00:00:00Z'
 

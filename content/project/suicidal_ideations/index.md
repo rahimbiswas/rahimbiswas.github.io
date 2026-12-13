@@ -5,7 +5,9 @@ summary: This study presents a comprehensive approach to analyze the user-genera
 tags:
   - Machine Learning
   - Healthcare
+  - Explainable AI
   - Deep Learning
+  - Natural Language Processing
 
 date: '2025-09-02T00:00:00Z'
 

@@ -66,12 +66,18 @@ summary: >-
   high-temperature applications.
 
 tags:
-  - DFT
+  - Density Functional Theory
   - First-Principles Calculations
   - Perovskite Materials
-  - Semiconductors
+  - Semiconductor Physics
+  - Electronic Properties
+  - Mechanical Properties
+  - Optical Properties
+  - Thermal Properties
+  - Photovoltaic Materials
   - Optoelectronics
   - High-Temperature Applications
+  - Thermal Barrier Coatings
 
 # Display this page in the Featured widget?
 featured: true
