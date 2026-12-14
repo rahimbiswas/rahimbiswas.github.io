@@ -106,19 +106,14 @@ sections:
               
               <span style="font-size: 1.5em;">**Academic Contributions:**</span> <br>
               <span style="font-size: 1.5em;">Mentorship</span>
-              * <strong>Student Research Mentoring</strong>: Mentored undergraduate students on thesis and project work in computational materials science.
+              * <strong>Student Research Mentoring</strong>: Mentored undergraduate and MS students on thesis and project work in computational materials science.
                 - 2024–2025 Session: Mentored 2 thesis students
                 - 2025–2026 Session: Mentored 4 thesis students and 2 project students
                 - 2026–2027 Session: Currently mentoring 6 thesis students
 
-              <span style="font-size: 1.5em;">Session Chair</span>
-              * <strong>ICCCI'21</strong>: Served as a session chair for the 2021 International Conference on Computer Communication and Informatics, IEEE, Sri Shakthi Institute of Engineering and Technology (SIET), India.
-
-              <span style="font-size: 1.5em;">Co-convener</span>
-              * <strong>MIDAS'21</strong>: Served as co-convener for the International Conference on Machine Intelligence and Data Science Applications (MIDAS 2021), Springer, Comilla University, Cumilla, Bangladesh.
               
               <span style="font-size: 1.5em;">Judge</span>
-              * <strong>IC4IR'21</strong>: Served as a judge for the Idea Contest 2024, organized by the Jahangirnagar University
+              * <strong>IC4IR'21</strong>: Served as a judge for the Idea Contest 2025, organized by the Jahangirnagar University
  
               <span style="font-size: 1.5em;">Journal Reviewer</span>
               * <strong>Material advances</strong>: Served as a reviewer for Material advances (RSC).
