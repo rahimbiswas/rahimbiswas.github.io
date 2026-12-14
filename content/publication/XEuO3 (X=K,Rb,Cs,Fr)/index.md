@@ -64,19 +64,12 @@ summary: >-
   and dynamical properties for potential opto-spintronic applications.
 
 tags:
-  - Density Functional Theory
+  - DFT
   - First-Principles Calculations
   - Perovskite Materials
   - Half-Metallicity
   - Spintronics
   - Opto-Spintronics
-  - Ferrimagnetism
-  - Magnetic Properties
-  - Electronic Properties
-  - Optical Properties
-  - Mechanical Properties
-  - Thermal Properties
-  - Phonon Dynamics
 
 # Display this page in the Featured widget?
 featured: true
