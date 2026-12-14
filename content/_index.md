@@ -116,12 +116,16 @@ sections:
               * <strong>MIDAS'21</strong>: Served as co-convener for the International Conference on Machine Intelligence and Data Science Applications (MIDAS 2021), Springer, Comilla University, Cumilla, Bangladesh.
               
               <span style="font-size: 1.5em;">Judge</span>
-              * <strong>IC4IR'21</strong>: Served as a judge for the Mujib 100 Idea Contest 2021, organized by the University Grants Commission (UGC) of Bangladesh, as part of the 4th Industrial Revolution and Beyond (IC4IR 2021) conference.
+              * <strong>IC4IR'21</strong>: Served as a judge for the Idea Contest 2024, organized by the Jahangirnagar University
  
               <span style="font-size: 1.5em;">Journal Reviewer</span>
               * <strong>Material advances</strong>: Served as a reviewer for Material advances (RSC).
               * <strong>Heliyon</strong>: Served as a reviewer for Heliyon (Elsevier).
               * <strong>Physica B: Condensed Matter</strong>: Served as a reviewer for Physica B: Condensed Matter (Elsevier).
+    
+              <span style="font-size: 1.5em;">Conference</span>
+              * <strong>BCA’26</strong>: “First-Principles Prediction of Half-Metallic Ferromagnetism, Mechanical Properties, and Direction-Dependent Optical Response in Hexagonal CsVO<sub>2</sub> for Spintronic Applications,” presented at the 11th Conference of Bangladesh Crystallographic Association (11th BCA), University of Dhaka, Bangladesh, November 27–28, 2026. <em>Best Poster Presenter Award</em>.
+              * <strong>ICFS’26</strong>: “Pressure-Dependent Structural, Elastic, Electronic and Optical Properties of Cubic AsSiO<sub>3</sub> Perovskite: A First-Principles Study,” presented at the 2nd International Conference on Frontiers in Science: Innovation & Technology for Greener Industry (2nd ICFS:ITGI), BUET, Dhaka, Bangladesh, January 15–16, 2026.
             
 
               <span style="font-size: 1.5em;">Speaker</span>
