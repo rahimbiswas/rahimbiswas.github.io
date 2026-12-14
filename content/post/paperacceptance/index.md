@@ -1,6 +1,6 @@
 ---
 title: Recent Paper Acceptance
-date: '202-11-14'
+date: '2026-14-11'
 # Is this an unpublished draft?
 draft: false
 
