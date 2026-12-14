@@ -25,7 +25,7 @@ organizations:
     url: https://juniv.edu/department/phy
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research interests include Machine Learning, Deep Learning, Natural Language Processing, AI in Healthcare, Privacy, and Security.
+bio: My research interests include DFT, Spintronics, Optoelectronics, Machine Learning, solar-cell, Spinel and Perovskite material.
 
 # Interests to show in About widget
 interests:
