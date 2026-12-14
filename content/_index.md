@@ -97,15 +97,15 @@ sections:
           date_start: '2013-01-26'
           description: |2-
               <span style="font-size: 1.5em;">**Research Awards:**</span>
-              * Received best paper award from the Third International Conference on Smart Systems: Innovations in Computing (SSIC), Springer, 2021.
-              * Received best paper award from the International Conference on Machine Intelligence and Data Science Applications (MIDAS), Springer, 2021.
-
+              * Best Poster Presenter Award: 11th Conference of Bangladesh Crystallographic Association (11th BCA), Department of Chemistry, University of Dhaka (November, 2026)
+              
               <span style="font-size: 1.5em;">**Scholarships:**</span>
-              * Received university yearly scholarship for outstanding results.
+              * NST Fellowship: Ministry of Science and Technology, Bangladesh (2025–2026).
+              * University Yearly Scholarship for Outstanding Results (BSc – every year; MS)
               * Received scholarship for achieving the top position in the undergraduate entrance exam.
               
               <span style="font-size: 1.5em;">**Academic Contributions:**</span> <br>
-              <span style="font-size: 1.5em;">Coach</span>
+              <span style="font-size: 1.5em;">Mentorship</span>
               * <strong>ICPC'24</strong>: Coached BSMRU Team at the International Collegiate Programming Contest (ICPC) Asia Dhaka Regional 2024.
               * <strong>NCPC'23</strong>: Coached BSMRU Team at the National Collegiate Programming Contest (NCPC), Bangladesh, 2023.
 
