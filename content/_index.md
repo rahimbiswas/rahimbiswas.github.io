@@ -75,7 +75,7 @@ sections:
           company_logo: JU
           location: Dhaka, Bangladesh
           date_start: '2026-06-05'
-          date_end: '2026-01-01'
+          date_end: '2027-01-01'
 
     design:
       columns: '2'
@@ -93,8 +93,8 @@ sections:
       #   Leave other parameters empty if not required.
       #   Begin multi-line descriptions with YAML's `|2-` multi-line prefix.
       items:
-        - date_end: '2024-12-31'
-          date_start: '2013-01-26'
+        - date_end: '2027-12-31'
+          date_start: '2020-03-26'
           description: |2-
               <span style="font-size: 1.5em;">**Research Awards:**</span>
               * Best Poster Presenter Award: 11th Conference of Bangladesh Crystallographic Association (11th BCA), Department of Chemistry, University of Dhaka (November, 2026)
@@ -119,9 +119,9 @@ sections:
               * <strong>IC4IR'21</strong>: Served as a judge for the Mujib 100 Idea Contest 2021, organized by the University Grants Commission (UGC) of Bangladesh, as part of the 4th Industrial Revolution and Beyond (IC4IR 2021) conference.
  
               <span style="font-size: 1.5em;">Journal Reviewer</span>
-              * <strong>IEEE Access</strong>: Served as a reviewer for IEEE Access.
-              * <strong>JMIR</strong>: Served as a reviewer for JMIR.
-              * <strong>JMIR Medical Informatics</strong>: Served as a reviewer for JMIR Medical Informatics.
+              * <strong>Material advances</strong>: Served as a reviewer for Material advances (RSC).
+              * <strong>Heliyon</strong>: Served as a reviewer for Heliyon (Elsevier).
+              * <strong>Physica B: Condensed Matter</strong>: Served as a reviewer for Physica B: Condensed Matter (Elsevier).
             
 
               <span style="font-size: 1.5em;">Speaker</span>
