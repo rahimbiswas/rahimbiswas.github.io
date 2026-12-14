@@ -72,7 +72,7 @@ tags:
   - Semiconductors
   - Photovoltaic Materials
   - Optoelectronics
-  - Thermal Barrier Coatings
+  - Thermal Barrier Coating
 
 # Display this page in the Featured widget?
 featured: true
