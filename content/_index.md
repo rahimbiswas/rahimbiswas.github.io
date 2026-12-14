@@ -106,8 +106,10 @@ sections:
               
               <span style="font-size: 1.5em;">**Academic Contributions:**</span> <br>
               <span style="font-size: 1.5em;">Mentorship</span>
-              * <strong>ICPC'24</strong>: Coached BSMRU Team at the International Collegiate Programming Contest (ICPC) Asia Dhaka Regional 2024.
-              * <strong>NCPC'23</strong>: Coached BSMRU Team at the National Collegiate Programming Contest (NCPC), Bangladesh, 2023.
+              * <strong>Student Research Mentoring</strong>: Mentored undergraduate students on thesis and project work in computational materials science.
+                - 2024–2025 Session: Mentored 2 thesis students
+                - 2025–2026 Session: Mentored 4 thesis students and 2 project students
+                - 2026–2027 Session: Currently mentoring 6 thesis students
 
               <span style="font-size: 1.5em;">Session Chair</span>
               * <strong>ICCCI'21</strong>: Served as a session chair for the 2021 International Conference on Computer Communication and Informatics, IEEE, Sri Shakthi Institute of Engineering and Technology (SIET), India.
