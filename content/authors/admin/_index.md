@@ -3,10 +3,10 @@
 title: Md. Rahim Biswas
 
 # # # Name pronunciation (optional)
-# name_pronunciation: Md. Rahim Biswas
+# name_pronunciation: Md. Rony Biswas
 
 # Full name (for SEO)
-first_name: Md. Rahim
+first_name: Md. Rony
 last_name: Biswas
 
 # Status emoji
