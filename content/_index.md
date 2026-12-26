@@ -111,10 +111,7 @@ sections:
                 - 2025–2026 Session: Mentored 4 thesis students and 2 project students
                 - 2026–2027 Session: Currently mentoring 6 thesis students
 
-              
-              <span style="font-size: 1.5em;">Judge</span>
-              * <strong>IC4IR'21</strong>: Served as a judge for the Idea Contest 2025, organized by the Jahangirnagar University
- 
+           
               <span style="font-size: 1.5em;">Journal Reviewer</span>
               * <strong>Material advances</strong>: Served as a reviewer for Material advances (RSC).
               * <strong>Heliyon</strong>: Served as a reviewer for Heliyon (Elsevier).
