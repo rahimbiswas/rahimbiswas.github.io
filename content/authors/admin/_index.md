@@ -120,7 +120,9 @@ social:
 highlight_name: true
 ---
 
-I completed my Bachelor of Science (B.Sc.) degree in Physics from the Department of Physics, Jahangirnagar University (JU), savar, Dhaka, Bangladesh, with a CGPA of 3.79. Currently, I am pursuing my Master of Science (M.S.) degree in the same department. My academic interests include modern physics, computational physics, data analysis, and emerging interdisciplinary applications of science and technology.
+I completed my B.Sc. in Physics at Jahangirnagar University (JU), Savar, Dhaka, Bangladesh, with a CGPA of 3.79 out of 4.00 (3rd position), followed by an M.S. in Physics from the same department with a CGPA of 3.96 out of 4.00 (2nd position).
 
-I am currently seeking academic opportunities as a Lecturer in Physics at universities and higher educational institutions. I am enthusiastic about teaching, research, and academic development, and I aim to build a career in higher education and scientific research.
+My research interests include computational physics, density functional theory (DFT), spintronics, optoelectronics, machine learning, and advanced functional materials, particularly spinel and perovskite materials. I investigate the structural, mechanical, electronic, magnetic, and optical properties of novel materials for next-generation optoelectronic and spintronic devices.
+
+I am seeking a position as a Lecturer in Physics at a university or higher educational institution. I am passionate about teaching and research and aim to contribute to higher education through both.
 {style="text-align: justify;"}
